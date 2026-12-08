@@ -1,4 +1,4 @@
-## Hi, I'm Benhao 👋
+## Hi, I'm Tuplet 👋
 
 Full-stack software engineer focused on **TypeScript**, **Go**, and **AI Agent systems**.  
 Interested in developer tools, web engineering, lightweight infrastructure, and practical open-source software.
