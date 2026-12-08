@@ -1,16 +1,34 @@
-## Hi 👋 benhaooo here.
+## Hi, I'm Benhao 👋
 
+Full-stack software engineer focused on **TypeScript**, **Go**, and **AI Agent systems**.  
+I build developer tools, sandboxed agent platforms, and lightweight infrastructure, and share engineering notes at **[Tuplog](https://blog.tuplet.net)**.
 
-- 👩‍💻 Software Engineer with a focus on front-end development
-- 🧐 Interested in everything, know a little about everything
-- 📝 Vue.JS (TSX) / React for frontend, Use NodeJS / Python backend
-- 🌟 Make something to improve my life
-- 💕 Opensource
+### Selected Projects
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,vue,react,tailwindcss,less,npm,vite,electron,nodejs,python,java,git,linux,docker,git,github,mysql,cloudflare,vercel,vscode,md,ps,ai)
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[orvia](https://github.com/benhaooo/orvia)** | Enterprise AI Agent platform with Feishu & Web chat, per-session sandbox computers, MCP connectors, and scheduled tasks | `Go` `TypeScript` `Docker` |
+| **[atlasnode](https://github.com/benhaooo/atlasnode)** | Agentless multi-server observability & ops console with Smokeping monitoring, NodeQuality, WebSSH, and Docker topology | `Go` `React` `SQLite` |
+| **[cloud-agent](https://github.com/benhaooo/cloud-agent)** | Cloud coding agent running in isolated KVM MicroVM sandboxes with streaming tool calls and live preview | `TypeScript` `React` `Hono` `Postgres` |
+| **[wenqu](https://github.com/benhaooo/wenqu)** | Team knowledge base with RAG-powered grounded Q&A and citation tracking | `Java` `Spring Boot` `React` `pgvector` |
+| **[electron-vue3-starter](https://github.com/benhaooo/electron-vue3-starter)** | Electron + Vue 3 + Vite + TypeScript + Tailwind CSS desktop app starter template | `TypeScript` `Electron` `Vue 3` |
 
+### Tech Stack
 
-<img src="https://github-readme-stats.vercel.app/api?username=benhaooo&show_icons=true&theme=radical" alt="benhaooo's GitHub stats" height="185px"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=benhaooo&layout=compact&theme=radical" alt="Top Langs" height="185px">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,go,java,python,react,vue,tailwind,vite,nodejs,spring,electron,postgres,redis,docker,linux,git,cloudflare,vercel&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,go,java,python,react,vue,tailwind,vite,nodejs,spring,electron,postgres,redis,docker,linux,git,cloudflare,vercel&perline=9&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,go,java,python,react,vue,tailwind,vite,nodejs,spring,electron,postgres,redis,docker,linux,git,cloudflare,vercel&perline=9&theme=light" />
+</picture>
 
-![github contribution grid snake animation](https://raw.githubusercontent.com/benhaooo/benhaooo/output/github-contribution-grid-snake.svg)
+### Activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benhaooo/benhaooo/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/benhaooo/benhaooo/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/benhaooo/benhaooo/output/github-contribution-grid-snake.svg" />
+</picture>
+
+---
+
+📝 Blog: [blog.tuplet.net](https://blog.tuplet.net)
