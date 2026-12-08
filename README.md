@@ -6,9 +6,9 @@ Interested in developer tools, web engineering, lightweight infrastructure, and 
 ### Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Cjava%2Cpython%2Creact%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cspring%2Celectron%2Cpostgres%2Credis%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cvercel&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Cjava%2Cpython%2Creact%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cspring%2Celectron%2Cpostgres%2Credis%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cvercel&perline=9&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts%2Cgo%2Cjava%2Cpython%2Creact%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cspring%2Celectron%2Cpostgres%2Credis%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cvercel&perline=9&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Creact%2Cvue%2Cnodejs%2Ctailwind%2Cvite%2Cpython%2Cjava%2Cspring%2Celectron%2Cpostgres%2Credis%2Cmysql%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cvercel%2Cai&perline=10&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cgo%2Creact%2Cvue%2Cnodejs%2Ctailwind%2Cvite%2Cpython%2Cjava%2Cspring%2Celectron%2Cpostgres%2Credis%2Cmysql%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cvercel%2Cai&perline=10&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts%2Cgo%2Creact%2Cvue%2Cnodejs%2Ctailwind%2Cvite%2Cpython%2Cjava%2Cspring%2Celectron%2Cpostgres%2Credis%2Cmysql%2Cdocker%2Clinux%2Cgit%2Ccloudflare%2Cvercel%2Cai&perline=10&theme=light" />
 </picture>
 
 ### Activity
